@@ -1,253 +1,180 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="Rayhan Fahrezi Setiawan (Izer) — Full-Stack Engineer and System Architect">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="840" height="310" role="img" aria-label="Rayhan Fahrezi Setiawan — Crafting Digital Solutions with Creative Edge.">
   <title>Rayhan Fahrezi Setiawan (@Izerrr) — Izerworks</title>
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090C11" />
-      <stop offset="55%" stop-color="#0E131B" />
-      <stop offset="100%" stop-color="#111621" />
+    <linearGradient id="canvasGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0E10" />
+      <stop offset="55%" stop-color="#111112" />
+      <stop offset="100%" stop-color="#0A0F1A" />
     </linearGradient>
 
-    <radialGradient id="cobaltGlow" cx="80%" cy="42%" r="48%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22" />
-      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    <radialGradient id="topWash" cx="72%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#0258FF" stop-opacity="0.16" />
+      <stop offset="48%" stop-color="#0258FF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0258FF" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="amberGlow" cx="12%" cy="92%" r="40%">
-      <stop offset="0%" stop-color="#E08E45" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#E08E45" stop-opacity="0.03" />
-      <stop offset="100%" stop-color="#E08E45" stop-opacity="0" />
+    <radialGradient id="gridMaskGrad" cx="56%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#334155" stop-opacity="0.9" />
-      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.45" />
-    </linearGradient>
+    <mask id="gridMask">
+      <rect x="16" y="10" width="808" height="290" fill="url(#gridMaskGrad)" />
+    </mask>
 
-    <linearGradient id="topShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0" />
-      <stop offset="45%" stop-color="#60A5FA" stop-opacity="0.85" />
-      <stop offset="65%" stop-color="#E08E45" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#E08E45" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F8FAFC" />
-      <stop offset="72%" stop-color="#E2E8F0" />
-      <stop offset="100%" stop-color="#93C5FD" />
-    </linearGradient>
-
-    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.42" />
+    <pattern id="archGrid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#F4F4EE" stroke-opacity="0.045" stroke-width="1" />
     </pattern>
 
-    <clipPath id="winClip">
-      <rect x="16" y="12" width="808" height="276" rx="14" />
+    <!-- Fine editorial paper grain matching ftsduaenam.web.id -->
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono" />
+      <feComponentTransfer in="mono" result="faint">
+        <feFuncA type="linear" slope="0.032" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="faint" mode="screen" />
+    </filter>
+
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5C9AFF" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#0258FF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F4F4EE" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="ribbonSoft" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4F4EE" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#5C9AFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0258FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="railShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0258FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#5C9AFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0258FF" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="frameClip">
+      <rect x="16" y="10" width="808" height="290" rx="6" />
     </clipPath>
 
-    <clipPath id="shimmerClip">
-      <rect x="16" y="12" width="808" height="3" rx="1.5" />
+    <clipPath id="railClip">
+      <rect x="52" y="246" width="736" height="2" />
     </clipPath>
   </defs>
 
   <style>
     .sans {
-      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+      font-family: 'Segoe UI', 'Helvetica Neue', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+    }
+    .serif {
+      font-family: Georgia, 'Times New Roman', serif;
     }
     .mono {
-      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.85); }
+    @keyframes watermarkDrift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-14px); }
     }
-    @keyframes pulseRing {
-      0% { opacity: 0.65; transform: scale(0.75); }
-      100% { opacity: 0; transform: scale(2.4); }
-    }
-    @keyframes flowDash {
-      from { stroke-dashoffset: 32; }
+    @keyframes ribbonFlow {
+      from { stroke-dashoffset: 520; }
       to { stroke-dashoffset: 0; }
     }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
+    @keyframes ribbonBreath {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
     }
-    @keyframes starTwinkle {
-      0%, 100% { opacity: 0.25; }
-      50% { opacity: 0.9; }
+    @keyframes railSweep {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(800px); }
     }
-    @keyframes sweepBeam {
-      0% { transform: translateX(-820px); }
-      100% { transform: translateX(820px); }
-    }
-    @keyframes nodeGlow {
-      0%, 100% { stroke-opacity: 0.55; }
-      50% { stroke-opacity: 1; }
+    @keyframes statusBreath {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
     }
 
-    .live-dot {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: pulseDot 2.2s ease-in-out infinite;
+    .watermark {
+      animation: watermarkDrift 18s ease-in-out infinite;
     }
-    .live-ring {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: pulseRing 2.2s ease-out infinite;
+    .ribbon-trace {
+      stroke-dasharray: 140 380;
+      animation: ribbonFlow 11s linear infinite;
     }
-    .flow-line {
-      stroke-dasharray: 6 10;
-      animation: flowDash 2.4s linear infinite;
+    .ribbon-ambient {
+      animation: ribbonBreath 9s ease-in-out infinite;
     }
-    .flow-line-alt {
-      stroke-dasharray: 5 11;
-      animation: flowDash 3.1s linear infinite reverse;
+    .rail-beam {
+      animation: railSweep 8s ease-in-out infinite;
     }
-    .schematic-float {
-      animation: floatSlow 6s ease-in-out infinite;
+    .status-sq {
+      animation: statusBreath 3.2s ease-in-out infinite;
     }
-    .beam {
-      animation: sweepBeam 7s linear infinite;
-    }
-    .star-a { animation: starTwinkle 3.8s ease-in-out infinite; }
-    .star-b { animation: starTwinkle 4.9s ease-in-out 1.2s infinite; }
-    .star-c { animation: starTwinkle 3.1s ease-in-out 0.6s infinite; }
-    .node-pulse { animation: nodeGlow 3.2s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .live-dot, .live-ring, .flow-line, .flow-line-alt,
-      .schematic-float, .beam, .star-a, .star-b, .star-c, .node-pulse {
+      .watermark, .ribbon-trace, .ribbon-ambient, .rail-beam, .status-sq {
         animation: none;
       }
     }
   </style>
 
-  <!-- Outer subtle frame shadow layer -->
-  <rect x="16" y="12" width="808" height="276" rx="14" fill="url(#bgGrad)" />
+  <!-- Main canvas -->
+  <rect x="16" y="10" width="808" height="290" rx="6" fill="url(#canvasGrad)" />
 
-  <!-- Clipped interior background layers -->
-  <g clip-path="url(#winClip)">
-    <rect x="16" y="12" width="808" height="276" fill="url(#dotGrid)" />
-    <rect x="16" y="12" width="808" height="276" fill="url(#cobaltGlow)" />
-    <rect x="16" y="12" width="808" height="276" fill="url(#amberGlow)" />
-
-    <!-- Subtle starfield / ambient particles -->
-    <circle class="star-a" cx="510" cy="78" r="1.4" fill="#93C5FD" />
-    <circle class="star-b" cx="558" cy="202" r="1.2" fill="#E2E8F0" />
-    <circle class="star-c" cx="478" cy="240" r="1.1" fill="#E08E45" />
-    <circle class="star-a" cx="768" cy="64" r="1.3" fill="#60A5FA" />
-    <circle class="star-b" cx="790" cy="222" r="1.2" fill="#10B981" />
-    <circle class="star-c" cx="424" cy="68" r="1" fill="#CBD5E1" />
-    <circle class="star-b" cx="62" cy="212" r="1.1" fill="#60A5FA" />
-
-    <!-- Top chrome bar -->
-    <rect x="16" y="12" width="808" height="36" fill="#0B1018" fill-opacity="0.88" />
-    <line x1="16" y1="48" x2="824" y2="48" stroke="#1E293B" stroke-width="1" />
-
-    <!-- Sweeping accent light on top edge -->
-    <g clip-path="url(#shimmerClip)">
-      <rect class="beam" x="16" y="12" width="420" height="3" fill="url(#topShimmer)" />
+  <g clip-path="url(#frameClip)">
+    <!-- Subtle architectural grid (izerworks.my.id) -->
+    <g mask="url(#gridMask)">
+      <rect x="16" y="10" width="808" height="290" fill="url(#archGrid)" />
     </g>
 
-    <!-- Subtle corner architectural brackets -->
-    <path d="M 32 268 L 32 276 L 40 276" fill="none" stroke="#334155" stroke-width="1.2" />
-    <path d="M 808 268 L 808 276 L 800 276" fill="none" stroke="#334155" stroke-width="1.2" />
-  </g>
+    <!-- Single quiet Electric Cobalt ambient light -->
+    <rect x="16" y="10" width="808" height="290" fill="url(#topWash)" />
 
-  <!-- Crisp outer border -->
-  <rect x="16" y="12" width="808" height="276" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
+    <!-- Fine paper grain overlay -->
+    <rect x="16" y="10" width="808" height="290" fill="#111112" fill-opacity="0.01" filter="url(#paperGrain)" />
 
-  <!-- macOS Traffic Lights -->
-  <circle cx="38" cy="30" r="5" fill="#FF5F56" fill-opacity="0.9" />
-  <circle cx="55" cy="30" r="5" fill="#FFBD2E" fill-opacity="0.9" />
-  <circle cx="72" cy="30" r="5" fill="#27C93F" fill-opacity="0.9" />
+    <!-- Giant drifting ghost watermark (izerworks.my.id) -->
+    <text x="415" y="230" class="sans watermark" font-size="214" font-weight="800" fill="#F4F4EE" fill-opacity="0.028" letter-spacing="-8">IZER</text>
 
-  <!-- Terminal title -->
-  <text x="94" y="34" class="mono" font-size="11.5" fill="#8B98AB" letter-spacing="0.4">izer@github  ~/izerworks</text>
-
-  <!-- Right window status badge -->
-  <rect x="706" y="20" width="98" height="20" rx="10" fill="#111827" stroke="#1F2937" stroke-width="1" />
-  <circle class="live-ring" cx="720" cy="30" r="3" fill="#10B981" />
-  <circle class="live-dot" cx="720" cy="30" r="3" fill="#10B981" />
-  <text x="730" y="33.5" class="mono" font-size="10" fill="#A7F3D0" letter-spacing="0.6">main · 2026</text>
-
-  <!-- Left Content Column -->
-  <!-- Status eyebrow pill -->
-  <rect x="48" y="68" width="228" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1" />
-  <circle class="live-ring" cx="63" cy="80" r="3.2" fill="#10B981" />
-  <circle class="live-dot" cx="63" cy="80" r="3.2" fill="#10B981" />
-  <text x="75" y="83.5" class="mono" font-size="10" fill="#93C5FD" letter-spacing="0.7">OPEN TO BUILD / COLLAB · ID</text>
-
-  <!-- Main Name -->
-  <text x="48" y="136" class="sans" font-size="34" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.6">Rayhan Fahrezi Setiawan</text>
-
-  <!-- Handle & Academic affiliation -->
-  <text x="48" y="162" class="mono" font-size="13.5" fill="#60A5FA" font-weight="600">@Izerrr</text>
-  <text x="114" y="162" class="mono" font-size="13" fill="#475569">//</text>
-  <text x="136" y="162" class="mono" font-size="13" fill="#CBD5E1">Izer</text>
-  <text x="176" y="162" class="mono" font-size="13" fill="#475569">·</text>
-  <text x="190" y="162" class="mono" font-size="12.5" fill="#94A3B8">Informatics · FATISDA UNS '26</text>
-
-  <!-- Tagline -->
-  <text x="48" y="191" class="sans" font-size="14.5" fill="#9CA3AF" font-weight="400">Full-Stack Engineer &amp; Former Student Council President —</text>
-  <text x="48" y="211" class="sans" font-size="14.5" fill="#CBD5E1" font-weight="500">architecting scalable platforms &amp; ergonomic web engines.</text>
-
-  <!-- Stack Pills Row (48..792, aligned with SYS://TOPOLOGY right edge) -->
-  <g font-size="11" class="mono">
-    <rect x="48" y="236" width="134" height="26" rx="6" fill="#111827" stroke="#243044" stroke-width="1" />
-    <text x="115" y="253" text-anchor="middle" fill="#E2E8F0">Next.js 14–16</text>
-
-    <rect x="194" y="236" width="138" height="26" rx="6" fill="#111827" stroke="#243044" stroke-width="1" />
-    <text x="263" y="253" text-anchor="middle" fill="#E2E8F0">Flask · PHP API</text>
-
-    <rect x="344" y="236" width="154" height="26" rx="6" fill="#111827" stroke="#243044" stroke-width="1" />
-    <text x="421" y="253" text-anchor="middle" fill="#93C5FD">Supabase Postgres</text>
-
-    <rect x="510" y="236" width="134" height="26" rx="6" fill="#111827" stroke="#243044" stroke-width="1" />
-    <text x="577" y="253" text-anchor="middle" fill="#E2E8F0">Discord.js v14</text>
-
-    <rect x="656" y="236" width="136" height="26" rx="6" fill="#111827" stroke="#3B2A1A" stroke-width="1" />
-    <text x="724" y="253" text-anchor="middle" fill="#F0B175">Cloudflare Edge</text>
-  </g>
-
-  <!-- Right-side Architectural System Topology Graphic -->
-  <g transform="translate(578, 68)">
-    <g class="schematic-float">
-    <!-- Subtle backdrop card -->
-    <rect x="0" y="0" width="214" height="148" rx="10" fill="#0D121B" fill-opacity="0.72" stroke="#1E293B" stroke-width="1" />
-    <text x="12" y="19" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.8">SYS://TOPOLOGY</text>
-    <circle cx="198" cy="15.5" r="2.5" fill="#3B82F6" />
-
-    <!-- Animated connector lines -->
-    <path class="flow-line" d="M 48 54 L 107 78" fill="none" stroke="#3B82F6" stroke-width="1.3" stroke-opacity="0.8" />
-    <path class="flow-line-alt" d="M 166 54 L 107 78" fill="none" stroke="#E08E45" stroke-width="1.3" stroke-opacity="0.75" />
-    <path class="flow-line" d="M 107 78 L 56 118" fill="none" stroke="#10B981" stroke-width="1.3" stroke-opacity="0.75" />
-    <path class="flow-line-alt" d="M 107 78 L 158 118" fill="none" stroke="#60A5FA" stroke-width="1.3" stroke-opacity="0.75" />
-    <line x1="48" y1="54" x2="166" y2="54" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4" />
-
-    <!-- Top Left Node: WEB -->
-    <rect x="18" y="36" width="58" height="24" rx="5" fill="#111A2B" stroke="#3B82F6" stroke-width="1" />
-    <text x="47" y="51.5" text-anchor="middle" class="mono" font-size="9.5" fill="#93C5FD" font-weight="600">WEB</text>
-
-    <!-- Top Right Node: API -->
-    <rect x="138" y="36" width="58" height="24" rx="5" fill="#1E1610" stroke="#E08E45" stroke-width="1" />
-    <text x="167" y="51.5" text-anchor="middle" class="mono" font-size="9.5" fill="#F0B175" font-weight="600">API</text>
-
-    <!-- Center Hub: IZER / CORE -->
-    <circle class="node-pulse" cx="107" cy="78" r="19" fill="#0F172A" stroke="#60A5FA" stroke-width="1.4" />
-    <circle cx="107" cy="78" r="13" fill="#172554" fill-opacity="0.7" />
-    <text x="107" y="81.5" text-anchor="middle" class="mono" font-size="8.5" fill="#F8FAFC" font-weight="700">CORE</text>
-
-    <!-- Bottom Left Node: DB -->
-    <rect x="26" y="112" width="58" height="24" rx="5" fill="#0C1F1A" stroke="#10B981" stroke-width="1" />
-    <text x="55" y="127.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6EE7B7" font-weight="600">DB</text>
-
-    <!-- Bottom Right Node: BOT -->
-    <rect x="130" y="112" width="58" height="24" rx="5" fill="#13182A" stroke="#60A5FA" stroke-width="1" />
-    <text x="159" y="127.5" text-anchor="middle" class="mono" font-size="9.5" fill="#BFDBFE" font-weight="600">BOT</text>
+    <!-- Sculptural minimalist vector ribbon (ftsduaenam.web.id Monolith DNA) -->
+    <g class="ribbon-ambient">
+      <path d="M 556 318 C 584 218, 634 152, 692 126 C 742 104, 788 78, 846 18" fill="none" stroke="url(#ribbonSoft)" stroke-width="1.2" />
+      <path d="M 588 316 C 618 232, 668 176, 728 144 C 776 118, 812 88, 848 36" fill="none" stroke="url(#ribbonSoft)" stroke-width="1" />
+      <path d="M 556 318 C 584 218, 634 152, 692 126 C 742 104, 788 78, 846 18" fill="none" stroke="url(#ribbonGrad)" stroke-width="1.8" class="ribbon-trace" stroke-linecap="round" />
+      <path d="M 608 26 C 646 98, 682 140, 744 186 C 788 218, 816 254, 838 308" fill="none" stroke="#F4F4EE" stroke-opacity="0.08" stroke-width="1" />
+      <!-- Single focal coordinate intersection marker -->
+      <circle cx="692" cy="126" r="3" fill="#0258FF" />
+      <circle cx="692" cy="126" r="8" fill="none" stroke="#5C9AFF" stroke-opacity="0.35" stroke-width="1" />
     </g>
   </g>
+
+  <!-- Crisp hairline border -->
+  <rect x="16" y="10" width="808" height="290" rx="6" fill="none" stroke="#F4F4EE" stroke-opacity="0.11" stroke-width="1" />
+
+  <!-- Top quiet editorial metadata -->
+  <rect class="status-sq" x="52" y="45" width="5" height="5" fill="#0258FF" />
+  <text x="66" y="51" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.8">00 / IZERWORKS</text>
+  <text x="788" y="51" text-anchor="end" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.6">SURAKARTA · ID</text>
+
+  <!-- Dominant Editorial Name (passes 3-second hierarchy test) -->
+  <text x="52" y="150" class="sans" font-size="44" font-weight="600" fill="#F4F4EE" letter-spacing="-1.3">Rayhan Fahrezi Setiawan<tspan fill="#5C9AFF">.</tspan></text>
+
+  <!-- Authentic italic editorial serif tagline (izerworks.my.id) -->
+  <text x="53" y="186" class="serif" font-size="22" font-style="italic" fill="#A1A19C" letter-spacing="0.1">Crafting Digital Solutions with Creative Edge.</text>
+
+  <!-- Subtle bottom role note -->
+  <text x="53" y="218" class="mono" font-size="10.5" fill="#8A8A84" letter-spacing="1.1">INFORMATICS · FATISDA UNS '26  /  FULL-STACK ENGINEER</text>
+
+  <!-- Bottom architectural hairline + quiet sweeping cobalt signal -->
+  <rect x="52" y="246.5" width="736" height="1" fill="#F4F4EE" fill-opacity="0.1" />
+  <g clip-path="url(#railClip)">
+    <rect class="rail-beam" x="52" y="246" width="240" height="2" fill="url(#railShimmer)" />
+  </g>
+
+  <!-- Bottom index row -->
+  <text x="52" y="271" class="mono" font-size="10" fill="#A1A19C" letter-spacing="1.4">@IZERRR</text>
+  <text x="420" y="271" text-anchor="middle" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.4">IZERWORKS.MY.ID  ·  FTSDUAENAM.WEB.ID</text>
+  <text x="788" y="271" text-anchor="end" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.4">EST. 2020 — 2026</text>
 </svg>

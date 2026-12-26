@@ -1,83 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 44" width="840" height="44" role="img" aria-label="Dynamic role ticker: building scalable platforms, decoupled APIs, real-time workflows, and ergonomic UX">
-  <title>Izer — Focus Ticker</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 46" width="840" height="46" role="img" aria-label="Our work speaks louder than others' words.">
+  <title>Izer — Editorial Ticker</title>
+  <defs>
+    <clipPath id="progressClip">
+      <rect x="16" y="40" width="808" height="2" />
+    </clipPath>
+  </defs>
   <style>
+    .serif {
+      font-family: Georgia, 'Times New Roman', serif;
+    }
     .mono {
-      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
     @keyframes cycle1 {
       0%, 21% { opacity: 1; transform: translateY(0px); }
-      25% { opacity: 0; transform: translateY(-6px); }
-      95% { opacity: 0; transform: translateY(6px); }
+      25% { opacity: 0; transform: translateY(-5px); }
+      95% { opacity: 0; transform: translateY(5px); }
       100% { opacity: 1; transform: translateY(0px); }
     }
     @keyframes cycle2 {
-      0%, 21% { opacity: 0; transform: translateY(6px); }
+      0%, 21% { opacity: 0; transform: translateY(5px); }
       25%, 46% { opacity: 1; transform: translateY(0px); }
-      50%, 100% { opacity: 0; transform: translateY(-6px); }
+      50%, 100% { opacity: 0; transform: translateY(-5px); }
     }
     @keyframes cycle3 {
-      0%, 46% { opacity: 0; transform: translateY(6px); }
+      0%, 46% { opacity: 0; transform: translateY(5px); }
       50%, 71% { opacity: 1; transform: translateY(0px); }
-      75%, 100% { opacity: 0; transform: translateY(-6px); }
+      75%, 100% { opacity: 0; transform: translateY(-5px); }
     }
     @keyframes cycle4 {
-      0%, 71% { opacity: 0; transform: translateY(6px); }
+      0%, 71% { opacity: 0; transform: translateY(5px); }
       75%, 96% { opacity: 1; transform: translateY(0px); }
-      100% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; transform: translateY(-5px); }
     }
-    @keyframes dot1 {
-      0%, 21% { opacity: 1; transform: scale(1.25); fill: #60A5FA; }
-      25%, 95% { opacity: 0.45; transform: scale(1); fill: #334155; }
-      100% { opacity: 1; transform: scale(1.25); fill: #60A5FA; }
-    }
-    @keyframes dot2 {
-      0%, 21% { opacity: 0.45; transform: scale(1); fill: #334155; }
-      25%, 46% { opacity: 1; transform: scale(1.25); fill: #60A5FA; }
-      50%, 100% { opacity: 0.45; transform: scale(1); fill: #334155; }
-    }
-    @keyframes dot3 {
-      0%, 46% { opacity: 0.45; transform: scale(1); fill: #334155; }
-      50%, 71% { opacity: 1; transform: scale(1.25); fill: #60A5FA; }
-      75%, 100% { opacity: 0.45; transform: scale(1); fill: #334155; }
-    }
-    @keyframes dot4 {
-      0%, 71% { opacity: 0.45; transform: scale(1); fill: #334155; }
-      75%, 96% { opacity: 1; transform: scale(1.25); fill: #60A5FA; }
-      100% { opacity: 0.45; transform: scale(1); fill: #334155; }
+    @keyframes progressBeat {
+      0% { transform: scaleX(0); }
+      92% { transform: scaleX(1); }
+      100% { transform: scaleX(1); }
     }
     .p1 { animation: cycle1 16s ease-in-out infinite; opacity: 1; }
     .p2 { animation: cycle2 16s ease-in-out infinite; opacity: 0; }
     .p3 { animation: cycle3 16s ease-in-out infinite; opacity: 0; }
     .p4 { animation: cycle4 16s ease-in-out infinite; opacity: 0; }
-    .d1, .d2, .d3, .d4 { transform-box: fill-box; transform-origin: center; }
-    .d1 { animation: dot1 16s ease-in-out infinite; fill: #60A5FA; }
-    .d2 { animation: dot2 16s ease-in-out infinite; fill: #334155; opacity: 0.45; }
-    .d3 { animation: dot3 16s ease-in-out infinite; fill: #334155; opacity: 0.45; }
-    .d4 { animation: dot4 16s ease-in-out infinite; fill: #334155; opacity: 0.45; }
+    .beat {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: progressBeat 4s linear infinite;
+    }
 
     @media (prefers-reduced-motion: reduce) {
       .p1 { animation: none; opacity: 1; }
       .p2, .p3, .p4 { animation: none; opacity: 0; }
-      .d1 { animation: none; opacity: 1; fill: #60A5FA; }
-      .d2, .d3, .d4 { animation: none; opacity: 0.45; fill: #334155; }
+      .beat { animation: none; transform: scaleX(1); opacity: 0.5; }
     }
   </style>
 
-  <rect x="126" y="6" width="588" height="32" rx="8" fill="#0D121B" stroke="#1E293B" stroke-width="1" />
+  <!-- Minimal hairline bar matching hero width -->
+  <rect x="16" y="4" width="808" height="38" rx="5" fill="#111112" stroke="#F4F4EE" stroke-opacity="0.1" stroke-width="1" />
 
-  <!-- Terminal prompt -->
-  <text x="148" y="26.5" class="mono" font-size="13" font-weight="700" fill="#3B82F6">&gt;_</text>
+  <!-- Rotating editorial statements (visible at t=0) -->
+  <g class="p1">
+    <text x="42" y="27.5" class="mono" font-size="10" fill="#5C9AFF" letter-spacing="1.4">01</text>
+    <text x="72" y="28" class="serif" font-size="14.5" font-style="italic" fill="#F4F4EE">Our work speaks louder than others' words.</text>
+    <text x="798" y="27.5" text-anchor="end" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.2">01 / 04</text>
+  </g>
+  <g class="p2">
+    <text x="42" y="27.5" class="mono" font-size="10" fill="#5C9AFF" letter-spacing="1.4">02</text>
+    <text x="72" y="28" class="serif" font-size="14.5" font-style="italic" fill="#F4F4EE">Informatics Undergraduate, FATISDA UNS Class of 2026.</text>
+    <text x="798" y="27.5" text-anchor="end" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.2">02 / 04</text>
+  </g>
+  <g class="p3">
+    <text x="42" y="27.5" class="mono" font-size="10" fill="#5C9AFF" letter-spacing="1.4">03</text>
+    <text x="72" y="28" class="serif" font-size="14.5" font-style="italic" fill="#F4F4EE">Former Student Council President &amp; Full-Stack Engineer.</text>
+    <text x="798" y="27.5" text-anchor="end" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.2">03 / 04</text>
+  </g>
+  <g class="p4">
+    <text x="42" y="27.5" class="mono" font-size="10" fill="#5C9AFF" letter-spacing="1.4">04</text>
+    <text x="72" y="28" class="serif" font-size="14.5" font-style="italic" fill="#F4F4EE">System architecture, real-time execution &amp; creative direction.</text>
+    <text x="798" y="27.5" text-anchor="end" class="mono" font-size="10" fill="#8A8A84" letter-spacing="1.2">04 / 04</text>
+  </g>
 
-  <!-- Rotating phrases (fade + slide avoids cross-OS font-metric clipping) -->
-  <text x="174" y="26.5" class="mono p1" font-size="12.5" fill="#CBD5E1">Building scalable academic &amp; operational platforms.</text>
-  <text x="174" y="26.5" class="mono p2" font-size="12.5" fill="#CBD5E1">Shipping decoupled Next.js, Flask &amp; PHP systems.</text>
-  <text x="174" y="26.5" class="mono p3" font-size="12.5" fill="#CBD5E1">Architecting real-time workflows with Discord.js &amp; Edge.</text>
-  <text x="174" y="26.5" class="mono p4" font-size="12.5" fill="#CBD5E1">Obsessed with ergonomic UX &amp; sub-second execution.</text>
-
-  <!-- Synced 4-step progress dots -->
-  <line x1="640" y1="15" x2="640" y2="29" stroke="#1E293B" stroke-width="1" />
-  <circle class="d1" cx="658" cy="22" r="2.6" />
-  <circle class="d2" cx="670" cy="22" r="2.6" />
-  <circle class="d3" cx="682" cy="22" r="2.6" />
-  <circle class="d4" cx="694" cy="22" r="2.6" />
+  <!-- Subtle bottom scroll-rail inspired progress bar (ftsduaenam.web.id) -->
+  <g clip-path="url(#progressClip)">
+    <rect class="beat" x="16" y="40.5" width="808" height="1.5" fill="#0258FF" fill-opacity="0.7" />
+  </g>
 </svg>
