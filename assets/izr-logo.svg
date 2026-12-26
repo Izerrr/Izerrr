@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 90" width="110" height="90" role="img" aria-label="IZR monogram logo">
+  <title>IZR</title>
+  <!-- Exact geometric vector reconstruction of Rayhan's IZR monogram -->
+  <g fill="#F4F4EE">
+    <!-- I -->
+    <rect x="0" y="0" width="12.5" height="90" />
+    <!-- Z -->
+    <path d="M 19 0 L 77 0 L 34.7 77 L 83 77 L 83 90 L 19 90 L 19 79.5 L 55.8 13 L 19 13 Z" />
+    <!-- R (upper bowl + crossbar + diagonal leg) -->
+    <path d="M 84 0 L 87 0 C 101 0, 109.5 11, 109.5 26.5 C 109.5 39, 103.5 48, 95.8 52 L 109.5 90 L 96 90 L 83.2 53.5 L 55.6 53.5 L 62.7 40.5 L 83.5 40.5 C 91.5 40.5, 96.4 35.1, 96.4 26.5 C 96.4 18.2, 91.5 13, 83.5 13 L 76.9 13 Z" />
+  </g>
+</svg>

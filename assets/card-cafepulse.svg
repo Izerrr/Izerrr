@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 152" width="412" height="152" role="img" aria-label="CafePulse — Decoupled cafe discovery and Crowd Pulse API">
+  <title>CafePulse Platform</title>
+  <defs>
+    <linearGradient id="cpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111112" />
+      <stop offset="100%" stop-color="#0E1522" />
+    </linearGradient>
+    <clipPath id="cpClip">
+      <rect x="0.5" y="0.5" width="411" height="151" rx="6" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseRing {
+      0% { transform: scale(0.7); opacity: 0.7; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    .ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 3s ease-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .ring { animation: none; opacity: 0.25; } }
+  </style>
+
+  <g clip-path="url(#cpClip)">
+    <rect x="0" y="0" width="412" height="152" fill="url(#cpBg)" />
+    <!-- Minimal radar / Crowd Pulse map pin motif -->
+    <g transform="translate(346, 102)">
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#F4F4EE" stroke-opacity="0.07" stroke-width="1" />
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#5C9AFF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 4" />
+      <circle class="ring" cx="0" cy="0" r="14" fill="none" stroke="#5C9AFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="4" fill="#0258FF" />
+      <line x1="-44" y1="0" x2="44" y2="0" stroke="#F4F4EE" stroke-opacity="0.06" stroke-width="1" />
+      <line x1="0" y1="-44" x2="0" y2="44" stroke="#F4F4EE" stroke-opacity="0.06" stroke-width="1" />
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="411" height="151" rx="6" fill="none" stroke="#F4F4EE" stroke-opacity="0.12" stroke-width="1" />
+
+  <text x="26" y="34" class="mono" font-size="9.5" fill="#5C9AFF" letter-spacing="1.4">02  /  WEB + FLASK API</text>
+  <text x="26" y="74" class="sans" font-size="30" font-weight="600" fill="#F4F4EE" letter-spacing="-0.6">CafePulse</text>
+  <text x="27" y="98" class="serif" font-size="14" font-style="italic" fill="#A1A19C">Cafe discovery &amp; Crowd Pulse check-in.</text>
+
+  <line x1="26" y1="116" x2="72" y2="116" stroke="#5C9AFF" stroke-opacity="0.5" stroke-width="1" />
+  <text x="26" y="134" class="mono" font-size="9.5" fill="#8A8A84" letter-spacing="0.8">Next.js 16  ·  Flask 3  ·  29 API</text>
+</svg>

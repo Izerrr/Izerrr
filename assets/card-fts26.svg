@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 152" width="412" height="152" role="img" aria-label="FTS26 Hub — Cohort ecosystem gateway and SurveyPanel">
+  <title>FTS26 Landing / Hub</title>
+  <defs>
+    <linearGradient id="ftsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111112" />
+      <stop offset="100%" stop-color="#0B1B3E" />
+    </linearGradient>
+    <clipPath id="ftsClip">
+      <rect x="0.5" y="0.5" width="411" height="151" rx="6" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#ftsClip)">
+    <rect x="0" y="0" width="412" height="152" fill="url(#ftsBg)" />
+    <!-- Minimalist 3-scene monolith portal motif (01 / 02 / 03) -->
+    <g transform="translate(316, 62)">
+      <rect x="0" y="34" width="18" height="46" rx="2" fill="#F4F4EE" fill-opacity="0.06" stroke="#F4F4EE" stroke-opacity="0.16" stroke-width="0.9" />
+      <rect x="24" y="10" width="22" height="70" rx="2" fill="#0258FF" fill-opacity="0.28" stroke="#5C9AFF" stroke-opacity="0.5" stroke-width="1" />
+      <rect x="52" y="24" width="18" height="56" rx="2" fill="#F4F4EE" fill-opacity="0.06" stroke="#F4F4EE" stroke-opacity="0.16" stroke-width="0.9" />
+      <text x="35" y="6" text-anchor="middle" class="mono" font-size="7.5" fill="#5C9AFF" letter-spacing="0.8">XXVI</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="411" height="151" rx="6" fill="none" stroke="#F4F4EE" stroke-opacity="0.12" stroke-width="1" />
+
+  <text x="26" y="34" class="mono" font-size="9.5" fill="#5C9AFF" letter-spacing="1.4">03  /  COHORT PORTAL</text>
+  <text x="26" y="74" class="sans" font-size="30" font-weight="600" fill="#F4F4EE" letter-spacing="-0.6">FTS26 <tspan class="serif" font-style="italic" font-weight="400" fill="#C8DBFF">Hub</tspan></text>
+  <text x="27" y="98" class="serif" font-size="14" font-style="italic" fill="#A1A19C">Gateway, SurveyPanel &amp; Mading board.</text>
+
+  <line x1="26" y1="116" x2="72" y2="116" stroke="#5C9AFF" stroke-opacity="0.5" stroke-width="1" />
+  <text x="26" y="134" class="mono" font-size="9.5" fill="#8A8A84" letter-spacing="0.8">Vite 8  ·  React 19  ·  Motion 14</text>
+</svg>

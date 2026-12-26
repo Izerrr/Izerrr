@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 152" width="412" height="152" role="img" aria-label="Izerworks — Headless personal brand engine and PHP REST API">
+  <title>Izerworks Ecosystem</title>
+  <defs>
+    <linearGradient id="iwBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111112" />
+      <stop offset="100%" stop-color="#16171A" />
+    </linearGradient>
+    <clipPath id="iwClip">
+      <rect x="0.5" y="0.5" width="411" height="151" rx="6" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#iwClip)">
+    <rect x="0" y="0" width="412" height="152" fill="url(#iwBg)" />
+    <!-- Minimalist architectural crosshair + frame motif -->
+    <g transform="translate(316, 68)">
+      <rect x="4" y="4" width="60" height="60" rx="4" fill="none" stroke="#F4F4EE" stroke-opacity="0.14" stroke-width="1" />
+      <line x1="4" y1="64" x2="64" y2="4" stroke="#5C9AFF" stroke-opacity="0.32" stroke-width="1" />
+      <circle cx="34" cy="34" r="10" fill="#111112" stroke="#F4F4EE" stroke-opacity="0.28" stroke-width="1" />
+      <circle cx="34" cy="34" r="2.6" fill="#0258FF" />
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="411" height="151" rx="6" fill="none" stroke="#F4F4EE" stroke-opacity="0.12" stroke-width="1" />
+
+  <text x="26" y="34" class="mono" font-size="9.5" fill="#8A8A84" letter-spacing="1.4">04  /  HEADLESS ENGINE</text>
+  <text x="26" y="74" class="sans" font-size="30" font-weight="600" fill="#F4F4EE" letter-spacing="-0.6">Izerworks</text>
+  <text x="27" y="98" class="serif" font-size="14" font-style="italic" fill="#A1A19C">Personal brand &amp; hardened REST API.</text>
+
+  <line x1="26" y1="116" x2="72" y2="116" stroke="#F4F4EE" stroke-opacity="0.28" stroke-width="1" />
+  <text x="26" y="134" class="mono" font-size="9.5" fill="#8A8A84" letter-spacing="0.8">Next.js 16  ·  GSAP  ·  PHP 8</text>
+</svg>
